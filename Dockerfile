@@ -23,8 +23,8 @@ COPY lib/ lib/
 COPY static/ static/
 
 # Create writable directories with correct ownership
-RUN mkdir -p cache presets clips \
-    && chown -R app:app cache presets clips
+RUN mkdir -p cache presets clips static/tts \
+    && chown -R app:app cache presets clips static/tts
 
 # Switch to non-root user
 USER app
